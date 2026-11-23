@@ -9,7 +9,7 @@ This repository contains my Python solutions to the algorithmic challenges from 
 ---
 
 
-## 1. Origin of Replication & Skew Analysis
+## 1. Origin of Replication and Skew Analysis
 
 when a cell divides, it has to replicate its entire DNA. In circular bacterial genomes, this process starts at a specific spot called oriC. Because DNA replication happens asymmetrically on the leading and lagging strands, bases mutate differently over time specifically, Guanine tends to drop off on the lagging strand template.
 
@@ -17,7 +17,7 @@ when a cell divides, it has to replicate its entire DNA. In circular bacterial g
 
 ---
 
-## 2. Exact & Approximate String Matching
+## 2. Exact and Approximate String Matching
 
 Proteins like DnaA and various transcription factors need to attach to specific short stretches of DNA (like DnaA boxes) to start biological processes. But these binding sites are not 100% identical everywhere, so we need tools that can search for exact matches as well as patterns with a few mutations.
 
@@ -26,11 +26,11 @@ Proteins like DnaA and various transcription factors need to attach to specific 
 * **00c reverse complement.py**: Takes a DNA string and flips it into its antiparallel reverse complement following standard Watson-Crick pairing rules (A to T, C to G).
 * **00d pattern matching.py**: Scans through an entire genome linearly to grab all the 0-based starting indexes where an exact target pattern appears.
 * **00e find clumps.py**: scans a genome of length L to find clumps meaning k-mers that cluster together by appearing at least a set number of times inside that localized window.
-* **02 hamming distance.py & 17 hamming distance utility.py**: Compares two strings of the exact same length side by side using code to count up how many mismatched letters there are.
-* **03 approx pattern matching.py & 18 approx pattern matching utility.py**: Scans a genome to find all positions where a pattern matches with up to a specified number of mismatches allowed.
- **04 approx pattern count.py & 19 approx pattern count utility.py**: Counts the total frequency of a pattern across a sequence while factoring in substitutions.
+* **02 hamming distance.py and 17 hamming distance utility.py**: Compares two strings of the exact same length side by side using code to count up how many mismatched letters there are.
+* **03 approx pattern matching.py and 18 approx pattern matching utility.py**: Scans a genome to find all positions where a pattern matches with up to a specified number of mismatches allowed.
+ **04 approx pattern count.py and 19 approx pattern count utility.py**: Counts the total frequency of a pattern across a sequence while factoring in substitutions.
 * **07Generate the d-Neighborhood of a String.py & 16 generating neighborhood.py**: Recursively builds out the full mutational neighborhood every single valid k-mer that sits within a Hamming distance from a starting seed.
-* **05frequent words with mismatches.py & 20 frequent words with mismatches utility.py**: Combines sliding windows with neighborhood generation to find the most common degenerate k-mers even when mutations are present.
+* **05frequent words with mismatches.py and 20 frequent words with mismatches utility.py**: Combines sliding windows with neighborhood generation to find the most common degenerate k-mers even when mutations are present.
 * **06Frequent Words with Mismatches and Reverse Complements Problem.py & 21 frequent words mismatches reverse complements utility.py**: Searches for consensus motifs by tallying approximate matches across both the forward strand and its reverse complement at the same time, mimicking how double stranded DNA actually works .
 
 ---
@@ -40,7 +40,7 @@ Proteins like DnaA and various transcription factors need to attach to specific 
 
 When cells respond to stress they turn on whole groups of genes at once by binding transcription factors to shared promoter regions upstream. Because these sequence motifs are short and noisy these scripts explore different ways to find them.
 
-* **08Motif Enumeration Problem.py & 10 motif enumeration.py**:  script that checks every possible motif variant to see which ones appear across all input sequences with at most a set number of mismatches.
+* **08Motif Enumeration Problem.py and 10 motif enumeration.py**:  script that checks every possible motif variant to see which ones appear across all input sequences with at most a set number of mismatches.
 * **11 median string.py**: Tests all possible nucleotide combinations to find the single consensus sequence that keeps the total Hamming distance across all promoter sequences as low as possible
 * **12 profile most probable kmer.py**: Takes a Position Weight Matrix probability profile and scans a DNA string to select the k-mer with the highest joint probability score
 * **13 greedy motif search.py**: A greedy approach that starts by selecting candidate k-mers from the first sequence, builds an evolving profile matrix, and picks the best matching choices in every subsequent sequence.
@@ -55,4 +55,4 @@ When cells respond to stress they turn on whole groups of genes at once by bindi
 
 Sequence alignment and dynamic programming approaches rely on breaking complex problems down into overlapping subproblems
 
-* **09The Change Problem.py & 22 change problem utility.py**: Solves  coin change problem using bottom up tabulation to find the minimum coins needed for any given amount. This serves as the foundational logic for building up to biological sequence alignment algorithms like Needleman Wunsch and Smith Waterman.
+* **09The Change Problem.py and 22 change problem utility.py**: Solves  coin change problem using bottom up tabulation to find the minimum coins needed for any given amount. This serves as the foundational logic for building up to biological sequence alignment algorithms like Needleman Wunsch and Smith Waterman.
